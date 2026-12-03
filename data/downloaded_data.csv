@@ -24,8 +24,8 @@ Id,Subject,Status,InProgress,LastModifiedOn,CreatedOn,OperatorUserId,OperatorFir
 1317,New doc from student,CLOSED,False,2026-11-20T11:02:09,2026-11-16T14:49:17,,,,2439,Teams test category
 1319,Re: SK Test event 19th Nov,PENDING,False,2026-11-18T10:34:52,2026-11-18T10:34:52,,,,2403,Event Query
 1321,Re: Placement posted by operator- 1811 - abc test,PENDING,False,2026-11-18T10:36:20,2026-11-18T10:36:20,,,,2074,EC form request
-1323,New doc from student,PENDING,False,2026-11-19T15:40:00,2026-11-19T15:33:36,,,,2051,Mental health - concern for self
 1323,Moved Message,PENDING,False,2026-11-19T15:40:00,2026-11-19T15:33:36,,,,2051,Mental health - concern for self
+1323,New doc from student,PENDING,False,2026-11-19T15:40:00,2026-11-19T15:33:36,,,,2051,Mental health - concern for self
 1325,My friend won't leave their room,RESPONDED,False,2026-12-02T10:39:25,2026-11-20T11:01:26,gtiadmin,gtiadmin,admin,2051,Disability - Appointment Request
 1325,,RESPONDED,False,2026-12-02T10:39:25,2026-11-20T11:01:26,gtiadmin,gtiadmin,admin,2051,Disability - Appointment Request
 1325,,RESPONDED,False,2026-12-02T10:39:25,2026-11-20T11:01:26,gtiadmin,gtiadmin,admin,2051,Disability - Appointment Request
@@ -50,3 +50,4 @@ Id,Subject,Status,InProgress,LastModifiedOn,CreatedOn,OperatorUserId,OperatorFir
 1341,Message access updated,RESPONDED,False,2026-11-26T11:47:02,2026-11-26T11:42:17,gtiadmin,gtiadmin,admin,2459,General CMH
 1341,I am struggling to adapt and integrate at uni.,RESPONDED,False,2026-11-26T11:47:02,2026-11-26T11:42:17,gtiadmin,gtiadmin,admin,2459,General CMH
 1341,Added to casebook,RESPONDED,False,2026-11-26T11:47:02,2026-11-26T11:42:17,gtiadmin,gtiadmin,admin,2459,General CMH
+1343,Question about X,PENDING,False,2026-12-03T12:26:29,2026-12-03T12:26:29,,,,988,Application help
