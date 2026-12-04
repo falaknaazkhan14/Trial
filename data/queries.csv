@@ -1,4 +1,7 @@
 Id,Subject,Status,InProgress,LastModifiedOn,CreatedOn,OperatorUserId,OperatorFirstName,OperatorLastName,UserId,QueryType
+485,Re: Concern for Chris,CLOSED,False,2026-12-02T10:58:15,2020-10-01T13:35:55,gtiadmin,gtiadmin,admin,708,Concern for a student
+1020,test,RESPONDED,False,2026-12-02T10:54:00,2025-06-18T10:28:26,gtiadmin,gtiadmin,admin,2107,Concern for a student
+1020,,RESPONDED,False,2026-12-02T10:54:00,2025-06-18T10:28:26,gtiadmin,gtiadmin,admin,2107,Concern for a student
 1289,Where do I pay my hall fees?,RESPONDED,False,2026-11-20T11:03:56,2026-09-30T10:58:49,gtiadmin,gtiadmin,admin,2370,Financial Payments
 1291,I think I have ADHD,RESPONDED,False,2026-11-20T11:03:42,2026-09-30T11:16:23,gtiadmin,gtiadmin,admin,2370,Disability - Learning Support
 1301,New query,PENDING,True,2026-11-01T13:59:12,2026-11-01T13:07:40,240,Ben ,Titford,1940,General Query
@@ -9,11 +12,11 @@ Id,Subject,Status,InProgress,LastModifiedOn,CreatedOn,OperatorUserId,OperatorFir
 1309,How do I apply for support?,RESPONDED,False,2026-11-04T11:59:29,2026-11-04T11:57:33,2432,MAP,Advisor [X],2431,MAP Learning Support
 1309,How do I apply for support?,RESPONDED,False,2026-11-04T11:59:29,2026-11-04T11:57:33,2432,MAP,Advisor [X],2431,MAP Learning Support
 1309,Added to casebook,RESPONDED,False,2026-11-04T11:59:29,2026-11-04T11:57:33,2432,MAP,Advisor [X],2431,MAP Learning Support
-1311,,PENDING,False,2026-11-16T14:44:08,2026-11-10T12:44:50,,,,2439,Mental health - concern for self
+1311,How do I apply for support?,PENDING,False,2026-11-16T14:44:08,2026-11-10T12:44:50,,,,2439,Mental health - concern for self
 1311,,PENDING,False,2026-11-16T14:44:08,2026-11-10T12:44:50,,,,2439,Mental health - concern for self
 1311,How do I apply for support?,PENDING,False,2026-11-16T14:44:08,2026-11-10T12:44:50,,,,2439,Mental health - concern for self
 1311,Added to casebook,PENDING,False,2026-11-16T14:44:08,2026-11-10T12:44:50,,,,2439,Mental health - concern for self
-1311,How do I apply for support?,PENDING,False,2026-11-16T14:44:08,2026-11-10T12:44:50,,,,2439,Mental health - concern for self
+1311,,PENDING,False,2026-11-16T14:44:08,2026-11-10T12:44:50,,,,2439,Mental health - concern for self
 1311,How do I apply for support?,PENDING,False,2026-11-16T14:44:08,2026-11-10T12:44:50,,,,2439,Mental health - concern for self
 1313,New doc from student,CLOSED,False,2026-11-20T11:02:40,2026-11-12T17:07:43,,,,2405,MAP Learning Support
 1313,Added to casebook,CLOSED,False,2026-11-20T11:02:40,2026-11-12T17:07:43,,,,2405,MAP Learning Support
@@ -23,8 +26,10 @@ Id,Subject,Status,InProgress,LastModifiedOn,CreatedOn,OperatorUserId,OperatorFir
 1321,Re: Placement posted by operator- 1811 - abc test,PENDING,False,2026-11-18T10:36:20,2026-11-18T10:36:20,,,,2074,EC form request
 1323,Moved Message,PENDING,False,2026-11-19T15:40:00,2026-11-19T15:33:36,,,,2051,Mental health - concern for self
 1323,New doc from student,PENDING,False,2026-11-19T15:40:00,2026-11-19T15:33:36,,,,2051,Mental health - concern for self
-1325,My friend won't leave their room,PENDING,False,2026-11-20T17:29:28,2026-11-20T11:01:26,1341,Alex,Bodian,2051,Disability - Learning Support
-1325,,PENDING,False,2026-11-20T17:29:28,2026-11-20T11:01:26,1341,Alex,Bodian,2051,Disability - Learning Support
+1325,My friend won't leave their room,RESPONDED,False,2026-12-02T10:39:25,2026-11-20T11:01:26,gtiadmin,gtiadmin,admin,2051,Disability - Appointment Request
+1325,,RESPONDED,False,2026-12-02T10:39:25,2026-11-20T11:01:26,gtiadmin,gtiadmin,admin,2051,Disability - Appointment Request
+1325,,RESPONDED,False,2026-12-02T10:39:25,2026-11-20T11:01:26,gtiadmin,gtiadmin,admin,2051,Disability - Appointment Request
+1325,My friend won't leave their room,RESPONDED,False,2026-12-02T10:39:25,2026-11-20T11:01:26,gtiadmin,gtiadmin,admin,2051,Disability - Appointment Request
 1327,test query email,CLOSED,False,2026-11-25T14:39:44,2026-11-20T14:54:48,gtiadmin,gtiadmin,admin,2405,General Query
 1327,test query email,CLOSED,False,2026-11-25T14:39:44,2026-11-20T14:54:48,gtiadmin,gtiadmin,admin,2405,General Query
 1329,jklj,PENDING,False,2026-11-21T12:42:58,2026-11-21T12:42:58,,,,1555,Application help
@@ -45,3 +50,4 @@ Id,Subject,Status,InProgress,LastModifiedOn,CreatedOn,OperatorUserId,OperatorFir
 1341,Message access updated,RESPONDED,False,2026-11-26T11:47:02,2026-11-26T11:42:17,gtiadmin,gtiadmin,admin,2459,General CMH
 1341,I am struggling to adapt and integrate at uni.,RESPONDED,False,2026-11-26T11:47:02,2026-11-26T11:42:17,gtiadmin,gtiadmin,admin,2459,General CMH
 1341,Added to casebook,RESPONDED,False,2026-11-26T11:47:02,2026-11-26T11:42:17,gtiadmin,gtiadmin,admin,2459,General CMH
+1343,Question about X,PENDING,False,2026-12-03T12:26:29,2026-12-03T12:26:29,,,,988,Application help

@@ -17,6 +17,45 @@
     },
     "data": [
         {
+            "Id": 485,
+            "Subject": "Re: Concern for Chris",
+            "Status": "CLOSED",
+            "InProgress": false,
+            "LastModifiedOn": "2026-12-02T10:58:15",
+            "CreatedOn": "2020-10-01T13:35:55",
+            "OperatorUserId": "gtiadmin",
+            "OperatorFirstName": "gtiadmin",
+            "OperatorLastName": "admin",
+            "UserId": "708",
+            "QueryType": "Concern for a student"
+        },
+        {
+            "Id": 1020,
+            "Subject": "test",
+            "Status": "RESPONDED",
+            "InProgress": false,
+            "LastModifiedOn": "2026-12-02T10:54:00",
+            "CreatedOn": "2025-06-18T10:28:26",
+            "OperatorUserId": "gtiadmin",
+            "OperatorFirstName": "gtiadmin",
+            "OperatorLastName": "admin",
+            "UserId": "2107",
+            "QueryType": "Concern for a student"
+        },
+        {
+            "Id": 1020,
+            "Subject": null,
+            "Status": "RESPONDED",
+            "InProgress": false,
+            "LastModifiedOn": "2026-12-02T10:54:00",
+            "CreatedOn": "2025-06-18T10:28:26",
+            "OperatorUserId": "gtiadmin",
+            "OperatorFirstName": "gtiadmin",
+            "OperatorLastName": "admin",
+            "UserId": "2107",
+            "QueryType": "Concern for a student"
+        },
+        {
             "Id": 1289,
             "Subject": "Where do I pay my hall fees?",
             "Status": "RESPONDED",
@@ -148,7 +187,7 @@
         },
         {
             "Id": 1311,
-            "Subject": null,
+            "Subject": "How do I apply for support?",
             "Status": "PENDING",
             "InProgress": false,
             "LastModifiedOn": "2026-11-16T14:44:08",
@@ -200,7 +239,7 @@
         },
         {
             "Id": 1311,
-            "Subject": "How do I apply for support?",
+            "Subject": null,
             "Status": "PENDING",
             "InProgress": false,
             "LastModifiedOn": "2026-11-16T14:44:08",
@@ -331,28 +370,54 @@
         {
             "Id": 1325,
             "Subject": "My friend won't leave their room",
-            "Status": "PENDING",
+            "Status": "RESPONDED",
             "InProgress": false,
-            "LastModifiedOn": "2026-11-20T17:29:28",
+            "LastModifiedOn": "2026-12-02T10:39:25",
             "CreatedOn": "2026-11-20T11:01:26",
-            "OperatorUserId": "1341",
-            "OperatorFirstName": "Alex",
-            "OperatorLastName": "Bodian",
+            "OperatorUserId": "gtiadmin",
+            "OperatorFirstName": "gtiadmin",
+            "OperatorLastName": "admin",
             "UserId": "2051",
-            "QueryType": "Disability - Learning Support"
+            "QueryType": "Disability - Appointment Request"
         },
         {
             "Id": 1325,
             "Subject": null,
-            "Status": "PENDING",
+            "Status": "RESPONDED",
             "InProgress": false,
-            "LastModifiedOn": "2026-11-20T17:29:28",
+            "LastModifiedOn": "2026-12-02T10:39:25",
             "CreatedOn": "2026-11-20T11:01:26",
-            "OperatorUserId": "1341",
-            "OperatorFirstName": "Alex",
-            "OperatorLastName": "Bodian",
+            "OperatorUserId": "gtiadmin",
+            "OperatorFirstName": "gtiadmin",
+            "OperatorLastName": "admin",
             "UserId": "2051",
-            "QueryType": "Disability - Learning Support"
+            "QueryType": "Disability - Appointment Request"
+        },
+        {
+            "Id": 1325,
+            "Subject": null,
+            "Status": "RESPONDED",
+            "InProgress": false,
+            "LastModifiedOn": "2026-12-02T10:39:25",
+            "CreatedOn": "2026-11-20T11:01:26",
+            "OperatorUserId": "gtiadmin",
+            "OperatorFirstName": "gtiadmin",
+            "OperatorLastName": "admin",
+            "UserId": "2051",
+            "QueryType": "Disability - Appointment Request"
+        },
+        {
+            "Id": 1325,
+            "Subject": "My friend won't leave their room",
+            "Status": "RESPONDED",
+            "InProgress": false,
+            "LastModifiedOn": "2026-12-02T10:39:25",
+            "CreatedOn": "2026-11-20T11:01:26",
+            "OperatorUserId": "gtiadmin",
+            "OperatorFirstName": "gtiadmin",
+            "OperatorLastName": "admin",
+            "UserId": "2051",
+            "QueryType": "Disability - Appointment Request"
         },
         {
             "Id": 1327,
@@ -613,6 +678,19 @@
             "OperatorLastName": "admin",
             "UserId": "2459",
             "QueryType": "General CMH"
+        },
+        {
+            "Id": 1343,
+            "Subject": "Question about X",
+            "Status": "PENDING",
+            "InProgress": false,
+            "LastModifiedOn": "2026-12-03T12:26:29",
+            "CreatedOn": "2026-12-03T12:26:29",
+            "OperatorUserId": null,
+            "OperatorFirstName": null,
+            "OperatorLastName": null,
+            "UserId": "988",
+            "QueryType": "Application help"
         }
     ]
 }
