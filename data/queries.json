@@ -17,6 +17,19 @@
     },
     "data": [
         {
+            "Id": 141,
+            "Subject": "hello need a job",
+            "Status": "RESPONDED",
+            "InProgress": false,
+            "LastModifiedOn": "2026-12-22T11:46:10",
+            "CreatedOn": "2015-06-05T12:59:24",
+            "OperatorUserId": "gtiadmin",
+            "OperatorFirstName": "gtiadmin",
+            "OperatorLastName": "admin",
+            "UserId": "testStudent1002",
+            "QueryType": "General Query/Help"
+        },
+        {
             "Id": 485,
             "Subject": "Re: Concern for Chris",
             "Status": "CLOSED",
@@ -730,6 +743,19 @@
             "OperatorLastName": "admin",
             "UserId": "1290",
             "QueryType": "Academic Misconduct query"
+        },
+        {
+            "Id": 1349,
+            "Subject": "xxxx",
+            "Status": "CLOSED",
+            "InProgress": false,
+            "LastModifiedOn": "2026-12-22T11:53:06",
+            "CreatedOn": "2026-12-22T11:52:18",
+            "OperatorUserId": null,
+            "OperatorFirstName": null,
+            "OperatorLastName": null,
+            "UserId": "831",
+            "QueryType": "CV, application, online profile"
         }
     ]
 }
