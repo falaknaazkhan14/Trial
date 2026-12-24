@@ -1,4 +1,5 @@
 Id,Subject,Status,InProgress,LastModifiedOn,CreatedOn,OperatorUserId,OperatorFirstName,OperatorLastName,UserId,QueryType
+141,hello need a job,RESPONDED,False,2026-12-22T11:46:10,2015-06-05T12:59:24,gtiadmin,gtiadmin,admin,testStudent1002,General Query/Help
 485,Re: Concern for Chris,CLOSED,False,2026-12-02T10:58:15,2020-10-01T13:35:55,gtiadmin,gtiadmin,admin,708,Concern for a student
 1020,test,RESPONDED,False,2026-12-02T10:54:00,2025-06-18T10:28:26,gtiadmin,gtiadmin,admin,2107,Concern for a student
 1020,,RESPONDED,False,2026-12-02T10:54:00,2025-06-18T10:28:26,gtiadmin,gtiadmin,admin,2107,Concern for a student
@@ -54,3 +55,4 @@ Id,Subject,Status,InProgress,LastModifiedOn,CreatedOn,OperatorUserId,OperatorFir
 1345,Testing queries - ang,PENDING,False,2026-12-16T10:25:39,2026-12-16T10:25:39,,,,551,EC form request
 1347,How do I raise a complaint?,RESPONDED,False,2026-12-17T12:52:27,2026-12-17T12:51:30,gtiadmin,gtiadmin,admin,1290,Academic Misconduct query
 1347,How do I raise a complaint?,RESPONDED,False,2026-12-17T12:52:27,2026-12-17T12:51:30,gtiadmin,gtiadmin,admin,1290,Academic Misconduct query
+1349,xxxx,CLOSED,False,2026-12-22T11:53:06,2026-12-22T11:52:18,,,,831,"CV, application, online profile"
